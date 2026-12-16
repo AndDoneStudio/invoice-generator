@@ -2,7 +2,7 @@
 
 A free, no-signup invoice generator with beautiful designs, made for people in the service industry. Fill in your details, pick a design, and download a PDF.
 
-**Live site:** https://invoicegenerator.anddonestudio.com
+**Live site:** https://invoicedonestudio.com
 
 ## Features
 
